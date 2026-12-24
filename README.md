@@ -1,8 +1,9 @@
 # Embedded Systems Programming on ARM Cortex-M3/M4
 
-Personal backup of the projects I wrote while taking the Udemy course
-"Embedded Systems Programming on ARM Cortex-M3/M4" (2026), targeting
-STM32F407 with STM32CubeIDE.
+Low-level ARM Cortex-M3/M4 projects for the STM32F407, written in C and
+inline assembly with STM32CubeIDE. The projects explore the processor
+architecture directly: exception handling, privilege levels, the NVIC,
+and system calls.
 
 ## Projects (`cortexmx/`)
 
@@ -19,5 +20,3 @@ STM32F407 with STM32CubeIDE.
 - `t-bit` - Thumb state T-bit
 - `task_scheduler` - simple round-robin task scheduler
 - `USART3_int_pend` - USART3 interrupt pending behavior
-
-Build artifacts are intentionally excluded.
